@@ -148,7 +148,7 @@ I used to work on (and still build upon) the following topics:
       </div>
     </div>
     <h3 class="publication-title"><span class="publication-id">[C8]</span> <a href="https://sensys.acm.org/2027/index.html">TrustDrive: A Hybrid Emulation Approach for Securing IoT Drivers with TrustZone</a></h3>
-    <p class="publication-authors"><strong class="publication-me">Tong Sun</strong>, Hailong Lin, Jiamei Lv, Yi Gao, and Wei Dong.</p>
+    <p class="publication-authors"><strong class="publication-me">Tong Sun</strong>, Hailong Lin, Jiamei Lv*, Yi Gao, and Wei Dong*.</p>
     <p class="publication-meta"><em>ACM/IEEE International Conference on Embedded Artificial Intelligence and Sensing Systems (SenSys), Boulder, CO, USA. May 17-20, 2027</em>.</p>
     <p class="publication-meta">Acceptance Rate (Cycle 1): 17.7% (43 conditionally accepted out of 243 submissions).</p>
     <div class="publication-ranks">
@@ -172,7 +172,7 @@ I used to work on (and still build upon) the following topics:
       </div>
     </div>
     <h3 class="publication-title"><span class="publication-id">[C7]</span> Securing Retrieval-Augmented Code Generation via Contextual Knowledge Injection: A Case for Embedded IoT Applications</h3>
-    <p class="publication-authors"><strong class="publication-me">Tong Sun</strong>, Jingyi Su, Yi Gao, and Wei Dong.</p>
+    <p class="publication-authors"><strong class="publication-me">Tong Sun</strong>, Jingyi Su, Yi Gao*, and Wei Dong*.</p>
     <p class="publication-meta"><em>The 35th USENIX Security Symposium (USENIX Security), Baltimore, MD, USA. August 12-14, 2026</em>.</p>
     <p class="publication-meta"> Acceptance Rate: Cycle B 12.5% (196 out of 1569).</p>
     <div class="publication-ranks">
@@ -196,7 +196,7 @@ I used to work on (and still build upon) the following topics:
       </div>
     </div>
     <h3 class="publication-title"><span class="publication-id">[C6]</span> RTInfer: Exploiting Concurrency for Multiple Real-Time DNN Inference on Edge GPUs</h3>
-    <p class="publication-authors">Renjie Li, <strong class="publication-me">Tong Sun</strong>, Yi Gao, and Wei Dong.</p>
+    <p class="publication-authors">Renjie Li, <strong class="publication-me">Tong Sun</strong>, Yi Gao*, and Wei Dong.</p>
     <p class="publication-meta"><em>Forty-third International Conference on Machine Learning (ICML), Seoul, South Korea. July 6-11, 2026</em>.</p>
     <p class="publication-meta">Acceptance Rate: 26.6% (6352 out of 23918).</p>
     <div class="publication-ranks">
