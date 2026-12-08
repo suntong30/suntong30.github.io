@@ -148,7 +148,7 @@ I used to work on (and still build upon) the following topics:
         <a href="https://sensys.acm.org/2027/">web</a>
       </div>
     </div>
-    <h3 class="publication-title"><span class="publication-id">[C8]</span> <a href="https://infocom2027.ieee-infocom.org/">UpChain: Securing Incremental Updates for IoT Devices with Blockchain</a></h3>
+    <h3 class="publication-title"><span class="publication-id">[C9]</span> <a href="https://infocom2027.ieee-infocom.org/">UpChain: Securing Incremental Updates for IoT Devices with Blockchain</a></h3>
     <p class="publication-authors"><strong class="publication-me">Tong Sun</strong>, Jiamei Lv, Yi Gao, and Wei Dong.</p>
     <p class="publication-meta"><em>IEEE International Conference on Computer Communications (INFOCOM), Honolulu, HI, USA. May 24-27, 2027</em>.</p>
     <p class="publication-meta">Acceptance Rate: 16.75% (400 out of 2388 submissions).</p>
