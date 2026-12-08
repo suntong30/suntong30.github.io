@@ -80,6 +80,7 @@ I used to work on (and still build upon) the following topics:
 
 <div class="news-panel" role="region" aria-label="News" tabindex="0">
 <ul class="news-timeline" role="list">
+  <li><em>2026.12</em>: 😃 Our work <strong>UpChain</strong> is <b><font color="blue">accepted</font></b> to <strong>IEEE INFOCOM 2027</strong>! See you in Honolulu.</li>
   <li><em>2026.11</em>: 😃 Invited to serve on the <b><font color="blue">AEC</font></b> of <strong>SenSys 2027</strong>.</li>
   <li><em>2026.10</em>: 🏆 Received the <b><font color="blue">2026 National Scholarship</font></b>!</li>
   <li><em>2026.09</em>: 🏆 Selected as a candidate for the <b><font color="blue">Chu Kochen Scholarship</font></b>.</li>
@@ -140,6 +141,24 @@ I used to work on (and still build upon) the following topics:
 
 <h2 class="publication-group__heading">2027</h2>
 <div class="publication-list">
+  <article class="publication-card" data-publication-card data-year="2027" data-type="conference" data-first-author="true">
+    <div class="publication-card__header">
+      <span class="publication-venue">IEEE INFOCOM'27</span>
+      <div class="publication-links">
+        <a href="https://sensys.acm.org/2027/">web</a>
+      </div>
+    </div>
+    <h3 class="publication-title"><span class="publication-id">[C8]</span> <a href="https://infocom2027.ieee-infocom.org/">UpChain: Securing Incremental Updates for IoT Devices with Blockchain</a></h3>
+    <p class="publication-authors"><strong class="publication-me">Tong Sun</strong>, Jiamei Lv, Yi Gao, and Wei Dong.</p>
+    <p class="publication-meta"><em>IEEE International Conference on Computer Communications (INFOCOM), Honolulu, HI, USA. May 24-27, 2027</em>.</p>
+    <p class="publication-meta">Acceptance Rate: 16.75% (400 out of 2388 submissions).</p>
+    <div class="publication-ranks">
+      <span class="publication-rank">CCF-A</span>
+      <span class="publication-rank">THCPL-A</span>
+      <span class="publication-rank">CORE A*</span>
+    </div>
+  </article>
+  
   <article class="publication-card" data-publication-card data-year="2027" data-type="conference" data-first-author="true">
     <div class="publication-card__header">
       <span class="publication-venue">ACM SenSys'27</span>
